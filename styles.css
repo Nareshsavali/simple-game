@@ -7,15 +7,22 @@
 
 /* Body Styling */
 body {
+   
     font-family: 'Poppins', sans-serif;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     height: 100vh;
-    background: linear-gradient(to bottom, #e0e0e0, #a0d8ef); /* Light gray to light blue gradient */
-    color: white;
+
+    background: linear-gradient(
+            rgba(0, 0, 0, 0.4),
+            rgba(0, 0, 0, 0.4)
+        );
+         color: white;
 }
+
+
 
 /* Container */
 .container {
